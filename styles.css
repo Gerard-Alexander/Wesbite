@@ -1,0 +1,580 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+@font-face {
+  font-family: 'Wasted Vindey';
+  src: url('fonts/rustic-roadway-personal-use/RusticRoadway.otf');
+}
+@font-face {
+  font-family: 'albertus';
+  src: url('fonts/albertus-mt-std/AlbertusMTStd.otf');
+}
+@font-face {
+    font-family: 'kaguya';
+    src: url('fonts/baker-signet-regular_Ur8ZK/Baker Signet Regular/Baker Signet Regular.otf');
+}
+@font-face {
+    font-family: 'arrietty';
+    src: url('fonts/EB_Garamond/static/EBGaramond-Regular.ttf');
+}
+@font-face {
+    font-family: 'ghibli';
+    src: url('fonts/ghibli/Eyad\ Al-Samman\ -\ Ghibli.otf');
+}
+.main{
+    width: 100%;
+    background: #FFFFFF;
+    background-position: center;
+    background-size: cover;
+    height: 200vh;
+}
+
+.main1{
+    width: 100%;
+    background: #FFFFFF;
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+    overflow-y: scroll;
+    scroll-snap-type: y mandatory;
+}
+
+.nav {
+    width: 100%;
+    height: 75px;
+    margin: auto;
+    position: sticky;
+    top: 0;
+    background-color: #FFFFFF;
+}
+
+.nav1 {
+    width: 1520px;
+    height: 75px;
+    margin: auto;
+    top: 0;
+    background-color: #FFFFFF;
+    scroll-snap-align: start;
+}
+
+.logo{
+    font-family: 'Wasted Vindey';
+    padding-left: 25%;
+    padding-top: 20px;
+    float: left;
+    font-size: 26px;
+}
+.menu{
+    width: 400px;
+    height: 70px;
+    float: left;
+}
+
+ul{
+    float: left;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+ul li{
+    list-style: none;
+    margin-left: 62px;
+    margin-top: 27px;
+    font-size: 14px;
+    text-align: center;
+}
+
+ul li a{
+    text-decoration: none;
+    color: gray;
+    font-family: Arial;
+    font-weight: bold;
+    transition: 0.4s ease-in-out;
+}
+
+
+ul li a:hover{
+    color: #5babab;
+}
+ul li a:active{
+    color: #5babab;
+}
+
+.introduction h1{
+    padding-top: 5px;
+    font-family: 'Wasted Vindey';
+    text-align: center;
+    font-size: 70px;
+}
+.introduction p{
+    font-family: 'ghibli';
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    
+}
+
+.references h1{
+    padding-top: 5px;
+    font-family: 'Wasted Vindey';
+    text-align: center;
+    font-size: 70px;
+    margin-bottom: 30px;
+}
+.references p{
+    font-family: 'ghibli';
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-size: 20px;
+    line-height: 40px;
+}
+.references p{
+    text-align: left;
+    margin-left: 30px;
+}
+.body{
+    background: #f7e9e1;
+    background: linear-gradient(454deg,rgba(247, 233, 225, 1) 0%, rgba(231, 222, 217, 1) 53%, rgba(231, 222, 217, 1) 99%);
+    width: 100%;
+    height: 70vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+}
+
+.body img{
+    height: 100%;
+}
+.body pre{
+    font-size: 30px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.details{
+    background: #5babab;
+    background: linear-gradient(454deg, rgba(91, 171, 171, 1) 0%, rgba(57, 120, 133, 1) 53%, rgba(19, 41, 42, 1) 99%);
+    width: 100%;
+    height: 70vh;
+    justify-content: center;
+    align-items: center;
+    padding-top: 50px;
+}
+
+.welcome{
+    font-family: 'Wasted Vindey';
+    font-size: 50px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.details1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.details1 img {
+   width: 500px;
+}
+.details1 pre {
+     font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.introduction img{
+    padding-left: 20%;
+    margin-top: -15%;
+}
+
+.hometown{
+    background-color: rgba(255, 255, 255, 0.5);
+    background-image: url(images/hometownbg.jpg);
+    background-size: cover; 
+    background-position: center; 
+    background-repeat: no-repeat; 
+    background-blend-mode: lighten;
+    width: 100%;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    padding-top: 70px;
+}
+
+.g{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    scroll-snap-align: start;
+}
+.c{
+    width: 100%;
+    height: 100vh;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    scroll-snap-align: start;
+}
+.video{
+    text-align: center;
+    margin-bottom: 20px;
+}
+.video1{
+    text-align: left;
+    padding-left: 30px;
+}
+
+.video2{
+    text-align: right;
+    padding-right: 120px;
+}
+.description{
+    text-align: center;
+
+}
+
+.character-name{
+    display: flex;
+    gap: 190px;
+    padding-left: 30px;
+    justify-content: left;
+}
+
+.characters{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    
+}
+
+.characters1{
+    display: flex;
+    gap: 70px;
+    justify-content: center;
+    
+}
+
+.characters img{
+    border-radius: 15%;
+    width: 200px;
+}
+
+.image{
+    width: 250px;
+    border-radius: 15%;
+    transition: 0.5s;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 20vh;
+}
+.speech{
+    margin-top: 50px;
+  margin-left:  42%;
+  background-image: url('images/bubbleSpeech.png');
+  width: 600px;
+  height: 400px;
+  background-position: center;
+  background-size: cover;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.speech p{
+    padding: 50px;
+    text-align: center;
+    font-size:22px;
+}
+.introduction figure img{
+}
+
+
+.g1-1{
+  background-image: url('ghibli/howlsCharacters/sofie.gif');
+  background-position: top;
+  background-size: cover;
+}
+.g1-2{
+  background-image: url('ghibli/howlsCharacters/howl.gif');
+  background-position: top;
+  background-size: cover;
+}
+.g1-3{
+  background-image: url('ghibli/howlsCharacters/calcifer.gif');
+  background-position: top;
+  background-size: cover;
+}
+.g1-4{
+  background-image: url('ghibli/howlsCharacters/markl.gif');
+  background-position: top;
+  background-size: cover;
+}
+.g1-5{
+  background-image: url('ghibli/howlsCharacters/scarcrow.gif');
+  background-position: center;
+  background-size: cover;
+}
+.g1-6{
+  background-image: url('ghibli/howlsCharacters/suliman.gif');
+  background-position: top;
+  background-size: cover;
+}
+.g1-7{
+  background-image: url('ghibli/howlsCharacters/witch.gif');
+  background-position: top;
+  background-size: cover;
+}
+
+.image p{
+    font-family: 'albertus';
+    opacity: 0;
+    transform: scale(0);
+    transition: 0.8s;
+    color: white;
+    font-size: 12px;
+    text-align: center;
+    margin: 10px;
+}
+
+.image:hover{
+    box-shadow: 0 0 0 100px rgba(0,0,0,0.9) inset;
+}
+
+.image:hover p{
+    opacity: 1;
+    transform: scale(1);
+
+}
+
+.characters figcaption{
+    text-align: center;
+    font-family: 'kaguya';
+    font-size: 20px;
+}
+
+.characters1 figcaption{
+    text-align: center;
+    font-family: 'kaguya';
+    font-size: 20px;
+}
+.introduction{
+    padding-top: 40px;
+    width: 100%;
+    height: 100vh;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;  
+    scroll-snap-align: start;
+    background-color: rgba(255, 255, 255, 0.5);
+    background-image: url(ghibli/mainbg.png);
+    background-size: cover; 
+    background-position: center; 
+    background-repeat: no-repeat; 
+    background-blend-mode: lighten;
+}
+.references{
+     padding-top: 40px;
+    width: 100%;
+    height: 100vh;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;  
+    scroll-snap-align: start;
+    background-color: rgba(255, 255, 255, 0.5);
+    background-image: url(images/references.jpg);
+    background-size: cover; 
+    background-position: center; 
+    background-repeat: no-repeat; 
+    background-blend-mode: lighten;
+}
+.ghibli {
+    padding-top: 40px;
+    width: 100%;
+    height: 100vh;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;  
+    scroll-snap-align: start;
+    background-color: rgba(255, 255, 255, 0.5);
+    background-image: url(ghibli/howlsbg.jpg);
+    background-size: cover; 
+    background-position: center; 
+    background-repeat: no-repeat; 
+    background-blend-mode: lighten;
+}
+
+.g1{
+    background-image: url(ghibli/howlsbg.jpg);
+    
+}
+
+.g1 pre {
+    font-family: 'albertus';
+    font-size: 22px;
+}
+
+.g1 pre h1{
+
+    font-size: 50px;
+    color: white;
+}
+
+.g2{
+    background-image: url(ghibli/kaguyabg.webp);
+}
+
+.g2 pre {
+    font-family: 'kaguya';
+    font-size: 22px;
+}
+
+.g2 pre h1{
+font-family: 'kaguya';
+    font-size: 50px;
+    color: rgb(232, 109, 177);
+}
+
+.g2-1{
+  background-image: url('ghibli/kaguyaCharacters/princess\ kaguya.webp');
+  background-position: top;
+  background-size: cover;
+}
+.g2-2{
+  background-image: url('ghibli/kaguyaCharacters/sutemar.webp');
+  background-position: center;
+  background-size: cover;
+}
+.g2-3{
+  background-image: url('ghibli/kaguyaCharacters/Ona.webp');
+  background-position: top;
+  background-size: cover;
+}
+.g2-4{
+  background-image: url('ghibli/kaguyaCharacters/Miyatsuko.webp');
+  background-position: center;
+  background-size: cover;
+}
+.g2-5{
+  background-image: url('ghibli/kaguyaCharacters/celestial\ being.webp');
+  background-position: center;
+  background-size: cover;
+}
+.g2-6{
+  background-image: url('ghibli/kaguyaCharacters/Menowara.webp');
+  background-position: center;
+  background-size: cover;
+}
+.g2-7{
+  background-image: url('ghibli//kaguyaCharacters/sagami.webp');
+  background-position: top;
+  background-size: cover;
+}
+
+.g3{
+    background-image: url(ghibli/arrietybg.jpg);
+}
+
+.g3 pre {
+    font-family: 'arrietty';
+    font-size: 22px;
+    padding-right: 50%;
+    margin-left: 30px;
+    text-align: center;
+}
+
+.g3 pre h1{
+font-family: 'arrietty';
+    font-size: 50px;
+    color: rgb(0, 136, 226);
+    text-align: center;
+}
+
+.g3-1{
+  background-image: url('ghibli/arrietyCharacters/Sho.webp');
+  background-position: top;
+  background-size: cover;
+}
+.g3-2{
+  background-image: url('ghibli/arrietyCharacters/arrietty.webp');
+  background-position: top;
+  background-size: cover;
+}
+.g3-3{
+  background-image: url('ghibli/arrietyCharacters/niya.webp');
+  background-position: center;
+  background-size: cover;
+}
+.g3-4{
+  background-image: url('ghibli/arrietyCharacters/haru.webp');
+  background-position: center;
+  background-size: cover;
+}
+.g3-5{
+  background-image: url('ghibli/arrietyCharacters/spiller.webp');
+  background-position: center;
+  background-size: cover;
+}
+.g3-6{
+  background-image: url('ghibli/arrietyCharacters/Pod.webp');
+  background-position: center;
+  background-size: cover;
+}
+.g3-7{
+  background-image: url('ghibli/arrietyCharacters/homily.webp');
+  background-position: center;
+  background-size: cover;
+}
+
+
+.g4{
+    background-image: url(ghibli/poppybg.jpg);
+}
+
+.g4 pre {
+    font-family: 'kaguya';
+    font-size: 22px;
+    padding-left: 50%;
+}
+
+.g4 pre h1{
+font-family: 'kaguya';
+    font-size: 50px;    
+    color: rgb(255, 255, 255);
+}
+
+.g4-1{
+  background-image: url('ghibli/fromPoppy/Umi_Matsuzaki.webp');
+  background-position: top;
+  background-size: cover;
+}
+.g4-2{
+  background-image: url('ghibli/fromPoppy/shun\ kazama.webp');
+  background-position: top;
+  background-size: cover;
+}
+.g4-3{
+  background-image: url('ghibli/fromPoppy/Yuuichirou_Sawamura.webp');
+  background-position: top;
+  background-size: cover;
+}
+.g4-4{
+  background-image: url('ghibli/fromPoppy/Ryouko_Matsuzaki.webp');
+  background-position: top;
+  background-size: cover;
+}
+.g4-5{
+  background-image: url('ghibli/fromPoppy/Sora_Matsuzaki.webp');
+  background-position: top;
+  background-size: cover;
+}
+
+
+
